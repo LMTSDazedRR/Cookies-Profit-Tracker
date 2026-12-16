@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "modId": "cookiesprofittracker",
+  "modName": "Cookie's Profit Tracker",
+  "modVersion": "1.1.0",
+  "versions": {
+    "1.21.11": {
+      "file": "mods/1.21.11/cookies-profit-tracker-1.21.11.jar",
+      "sha256": "e3110c21ee1de59868a843cc6d90d85bb35f40dbbcd3cbd2c5c0e014c3400f20"
+    },
+    "26.1": {
+      "file": "mods/26.1/cookies-profit-tracker-26.1.jar",
+      "sha256": "3afe81c377d97df485e0140e3cbf51a2e95f472abbd1bc3ae4731d327d70c895"
+    },
+    "26.1.2": {
+      "file": "mods/26.1.2/cookies-profit-tracker-26.1.2.jar",
+      "sha256": "dbadd339fab00d96eebe88e71e6b90511254c31c4c55ce97361b97bbb8b86182"
+    },
+    "26.2": {
+      "file": "mods/26.2/cookies-profit-tracker-26.2.jar",
+      "sha256": "4704b732e97fa598522f904e2cd2d15e06aac7978d02b63e9282f0a5fdf97c21"
+    }
+  }
+}

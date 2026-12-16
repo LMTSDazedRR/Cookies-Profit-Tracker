@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "cookiesprofittrackerdl",
+  "version": "${version}",
+  "name": "Cookie's Profit Tracker Downloader",
+  "description": "Downloads the Cookie's Profit Tracker build matching the current Minecraft version.",
+  "authors": ["Cookie"],
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.cookieprofittracker.downloader.DownloaderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.4",
+    "minecraft": "*",
+    "java": ">=21"
+  }
+}
